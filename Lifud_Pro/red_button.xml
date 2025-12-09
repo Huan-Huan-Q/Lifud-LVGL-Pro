@@ -1,0 +1,21 @@
+<!-- red_button.xml -->
+<component>
+	<api>
+		<prop type="string" name="btn_text" default="None" />
+	</api>
+
+	<consts>
+		<int name="thin" value="2" />
+	</consts>
+
+	<styles>
+		<style name="pressed_style" border_width="#thin" border_color="0xff0000" />
+	</styles>
+
+	<view extends="lv_button" style_radius="0" style_bg_color="0xff0000">
+		<style name="pressed_style" selector="pressed" />
+
+		<h3 text="Some text" />
+		<h3 text="$btn_text" y="40" />
+	</view>
+</component>

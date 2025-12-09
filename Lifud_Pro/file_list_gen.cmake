@@ -1,0 +1,5 @@
+list(
+  APPEND
+  PROJECT_SOURCES
+  ${CMAKE_CURRENT_LIST_DIR}/Lifud_Pro_gen.c
+  ${CMAKE_CURRENT_LIST_DIR}/Lifud_Pro.c)
